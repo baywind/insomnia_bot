@@ -1,0 +1,16 @@
+[project]
+name = "insomnia-bot-worker"
+version = "0.1.0"
+description = "Telegram forwarder bot on Cloudflare Workers (Python)"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.uv]
+dev-dependencies = [
+    "workers-py",
+    "workers-runtime-sdk",
+]
+
+[build-system]
+requires = ["uv"]
+build-backend = "uv.build"

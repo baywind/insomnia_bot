@@ -1,1 +1,9 @@
 /db.sqlite
+/.DS_Store
+/.idea/
+/venv/
+/other/
+db_editor.py
+experiment.py
+webhook_setter_local.py
+/.kilo/

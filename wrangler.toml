@@ -1,0 +1,12 @@
+name = "insomnia-bot-worker"
+main = "src/entry.py"
+compatibility_date = "2026-12-04"
+compatibility_flags = ["python_workers"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "insomnia-bot-db"
+database_id = ""
+
+[observability]
+enabled = true
